@@ -1,0 +1,167 @@
+    body{
+        margin:0;
+        font-family:"Poppins", sans-serif;
+        background: linear-gradient(135deg, #dbeafe, #e9d5ff, #d1fae5);
+
+        display:flex;
+        justify-content:center;
+        align-items:center;
+
+        min-height:100vh;
+        padding:20px;
+    }
+
+    .contenedor{
+        background: rgba(255,255,255,0.8);
+        backdrop-filter: blur(10px);
+
+        padding:30px;
+        border-radius:20px;
+
+        text-align:center;
+
+        width:900px;
+        max-width:95%;
+
+        box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1{
+        color:#6b7280;
+        margin-bottom:30px;
+    }
+
+
+
+    .numeros{
+        display:flex;
+        justify-content:center;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .numero{
+        width:85px;
+        height:85px;
+
+        object-fit:contain;
+
+        padding:12px;
+
+        background:white;
+
+        border-radius:50%;
+
+        border:4px solid transparent;
+
+        cursor:pointer;
+
+        transition:0.3s;
+
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+
+    .numero:hover{
+        transform:scale(1.08);
+    }
+
+
+    .numero.seleccionado{
+        border:4px solid #8b5cf6;
+        background:#ede9fe;
+
+        box-shadow:
+        0 0 15px #a78bfa,
+        0 0 30px rgba(139,92,246,0.4);
+
+        transform:scale(1.08);
+    }
+
+
+
+    .boton{
+        margin-top:35px;
+
+        width:260px;
+
+        padding:18px;
+
+        border:none;
+        border-radius:15px;
+
+        background:#8b5cf6;
+
+        color:white;
+
+        font-size:18px;
+        font-weight:bold;
+
+        cursor:pointer;
+
+        transition:0.3s;
+
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .boton:hover{
+        background:#7c3aed;
+        transform:scale(1.05);
+    }
+
+    .pinguinos{
+        margin-top:40px;
+
+        display:flex;
+        justify-content:center;
+        gap:15px;
+
+        flex-wrap:wrap;
+    }
+
+
+
+    .pinguino{
+        width:75px;
+
+        animation:aparecer 0.4s ease;
+    }
+
+
+    @keyframes aparecer{
+
+        from{
+            opacity:0;
+            transform:scale(0);
+        }
+
+        to{
+            opacity:1;
+            transform:scale(1);
+        }
+    }
+        
+    .btn-volver{
+        padding:12px 25px;
+
+        border:none;
+        border-radius:12px;
+
+        background:#60a5fa;
+
+        color:white;
+
+        font-size:16px;
+        font-weight:bold;
+
+        cursor:pointer;
+
+        transition:0.3s;
+
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn-volver:hover{
+        background:#3bf6e6;
+        transform:scale(1.05);
+    }
